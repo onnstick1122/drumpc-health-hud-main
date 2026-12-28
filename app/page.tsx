@@ -24,7 +24,7 @@ const CORE_SLOTS = 8;
 const HISTORY_LEN = 16;
 const WINDOWS_EXE_DOWNLOAD_URL =
   process.env.NEXT_PUBLIC_WINDOWS_EXE_URL ||
-  'https://github.com/YOUR_GITHUB_USER/drumpc-health-hud/releases/latest';
+  'https://github.com/onnstick1122/drumpc-health-hud-main/releases/download/v1.0.0/PC.Health.Monitor.Setup.1.0.0.exe';
 
 const baseline: Telemetry = {
   device: 'LOCAL PC', os: 'Windows', cpu: 'Detecting processor…', cpuCores: 0,
