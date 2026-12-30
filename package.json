@@ -1,6 +1,6 @@
 {
   "name": "drumpc-health-hud",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "private": true,
   "description": "Standalone Windows PC Health Monitor desktop dashboard",
   "main": "electron/main.js",
@@ -15,6 +15,11 @@
     "appId": "com.drumpc.healthhud",
     "productName": "PC Health Monitor",
     "asar": false,
+    "publish": {
+      "provider": "github",
+      "owner": "onnstick1122",
+      "repo": "drumpc-health-hud-main"
+    },
     "directories": {
       "output": "dist"
     },
